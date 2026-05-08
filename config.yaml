@@ -1,0 +1,7 @@
+# Finance ML Configuration
+ticker: AAPL                    # Stock ticker symbol
+start_date: '2020-01-01'        # Start date for data collection (YYYY-MM-DD)
+end_date: '2024-01-01'          # End date for data collection (YYYY-MM-DD)
+model_type: ridge          # Model type (RandomForest, Ridge)
+test_size: 0.2                  # Test set size (20%)
+tune_hyperparameters: True     # Enable hyperparameter tuning (true/false)
